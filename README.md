@@ -24,7 +24,7 @@ To use it you must first install APM, and then add as an APM dependency the pack
 ```mermaid
 flowchart LR
     A["KaxaNuk-APM<br/>common package"] -->|"apm install"| B["Your repo<br/>apm.yml"]
-    B -->|"apm config set target &lt;env&gt;"| C["Agent setup<br/>(e.g. .claude/)"]
+    B -->|"apm config set target"| C["Agent setup<br/>(e.g. .claude/)"]
 ```
 
 ---
